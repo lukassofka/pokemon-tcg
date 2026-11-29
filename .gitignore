@@ -14,3 +14,7 @@ replays/
 data/
 .env
 kaggle.json
+
+# Notes
+*.txt
+*.md
