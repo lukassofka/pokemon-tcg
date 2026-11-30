@@ -18,9 +18,6 @@ Project was deeply inspired by AlphaGo and other game-playing AIs.
 5. An own game engine and a dataset of all cards to train the agents on
 6. A proof of concept that reads the real game client's screen and plays it
 
-Not goals: competing in the Kaggle competition, or gaining an advantage over real players.
-All constraints are in `docs/constraints.md`.
-
 ## Requirements
 
 - [uv](https://docs.astral.sh/uv/), which installs Python 3.12 and all dependencies
@@ -31,12 +28,12 @@ All constraints are in `docs/constraints.md`.
 ## Getting started
 
 ```bash
-git clone <repository-url> pokemon_tcg
+git clone https://github.com/lukassofka/pokemon-tcg pokemon_tcg
 cd pokemon_tcg
-make setup    # install Python 3.12 and the dependencies into .venv
-make play     # play one random game
+make setup
+make play
 ```
 
 ## License
 
-MIT, see [LICENSE](LICENSE). It covers the code in this repository only.
+MIT, see [LICENSE](LICENSE).
