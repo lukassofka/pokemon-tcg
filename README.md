@@ -1,12 +1,11 @@
 # Pokémon Trading Card Game Autoplay
 
-A self-learning project: agents that play the Pokémon Trading Card Game,
-built to learn software design, data science, search algorithms and machine learning along the way.
+A self-learning project: the goal is to create agents capable of playing and ideally winning the Pokémon TCG.
 
-It started from the Kaggle "PTCG AI Battle Challenge" but does not compete in it: Kaggle's
-game engine is used as a tool to play games on. Later the project will get its own engine.
+The project started from the Kaggle "PTCG AI Battle Challenge" but does not compete in it. Kaggle's
+game engine is used as a tool to play games on in the early stages of the project. Later the project will hopefully get its own engine and more sophisticated agents.
 
-Project was deeply inspired by AlphaGo and other game-playing AIs.
+The project was deeply inspired by AlphaGo and other game-playing AIs.
 
 
 ## Goals
@@ -15,8 +14,11 @@ Project was deeply inspired by AlphaGo and other game-playing AIs.
 2. Agents that learn the game with machine learning
 3. Combining these methods to find the best play
 4. Making it fast: parallel games, profiling, other languages called from Python
-5. An own game engine and a dataset of all cards to train the agents on
+5. Its own game engine and a dataset of all cards to train the agents on
 6. A proof of concept that reads the real game client's screen and plays it
+
+## Status
+Very early stage: exploring the Kaggle engine. I'm trying to understand the data and build tools to see the changes across decisions in a single game. That includes building Python notebooks to visualize the relations and explore the logs.
 
 ## Requirements
 
