@@ -1,0 +1,175 @@
+<mxfile host="Electron" agent="5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/90.0.4430.212 Safari/537.36">
+  <diagram id="52a04d89-c75d-2922-d76d-85b35f80e030" name="Components">
+    <mxGraphModel dx="1659" dy="1009" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="900" background="none" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="evaluator" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Evaluator&lt;br&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;&lt;i&gt;progress over time,&lt;/i&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;&lt;i&gt;win rates&lt;/i&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="360" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="runner" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Game Runner&lt;br&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;&lt;i&gt;handles one game&lt;/i&gt;&lt;/span&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="360" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="agents-back2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="160" x="69.94" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="agents-back1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="80" width="160" x="89.94" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="agents" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Game Agents&lt;br&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;&lt;i&gt;various methods&lt;/i&gt;&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;&lt;i&gt;(random, human, ...)&lt;/i&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="109.94" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="logging" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Logging" vertex="1">
+          <mxGeometry height="80" width="160" x="600" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-24" edge="1" parent="1" source="4f9E9NTOsXPP6poU2Y-o-23" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="records">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-25" connectable="0" parent="4f9E9NTOsXPP6poU2Y-o-24" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="reads" vertex="1">
+          <mxGeometry relative="1" x="-0.1667" y="1" as="geometry">
+            <mxPoint x="8" y="-9" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="records" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="Records" vertex="1">
+          <mxGeometry height="80" width="80" x="840" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="interface" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Game Engine Interface" vertex="1">
+          <mxGeometry height="80" width="160" x="360" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="real-backend" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;strokeColor=#666666;fontColor=#666666;" value="Real Game Backend" vertex="1">
+          <mxGeometry height="80" width="160" x="560" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-6" edge="1" parent="1" source="kaggle-backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="kaggle-engine">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="kaggle-backend" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Kaggle Backend" vertex="1">
+          <mxGeometry height="80" width="160" x="360" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="own-engine" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;strokeColor=#666666;fontColor=#666666;" value="Own Engine" vertex="1">
+          <mxGeometry height="80" width="160" x="109.94" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="actual-game" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;strokeColor=#666666;fontColor=#666666;" value="Actual Game" vertex="1">
+          <mxGeometry height="80" width="160" x="560" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="kaggle-engine" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Kaggle Engine&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;i&gt;closed library&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="360" y="780" as="geometry" />
+        </mxCell>
+        <mxCell id="e-eval-runner" edge="1" parent="1" source="evaluator" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;labelBackgroundColor=default;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="runner" value="plays N games">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-eval-records" edge="1" parent="1" source="evaluator" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;labelBackgroundColor=default;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="records" value="reads results">
+          <mxGeometry relative="1" x="-0.2" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-runner-agents" edge="1" parent="1" source="runner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;labelBackgroundColor=default;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.375;entryDx=0;entryDy=0;" target="agents" value="2 players">
+          <mxGeometry relative="1" y="-10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-runner-logging" edge="1" parent="1" source="runner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;labelBackgroundColor=default;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="logging" value="observations">
+          <mxGeometry relative="1" y="10" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-logging-records" edge="1" parent="1" source="logging" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;labelBackgroundColor=default;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="records" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-12" connectable="0" parent="e-logging-records" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="logs" vertex="1">
+          <mxGeometry relative="1" x="-0.1458" y="-2" as="geometry">
+            <mxPoint x="6" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e-runner-interface" edge="1" parent="1" source="runner" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;labelBackgroundColor=default;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="interface" value="send action /&lt;br&gt;get new state">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-real-game" edge="1" parent="1" source="real-backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;labelBackgroundColor=default;strokeColor=#666666;fontColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="actual-game" value="screen capture">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="i-own" edge="1" parent="1" source="own-engine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=block;endFill=0;endSize=10;strokeColor=#666666;exitX=0.75;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="interface">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-3" edge="1" parent="1" source="real-backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=block;endFill=0;endSize=10;strokeColor=#666666;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="interface">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="900" y="820" as="sourcePoint" />
+            <mxPoint x="900" y="760" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-5" edge="1" parent="1" source="kaggle-backend" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=block;endFill=0;endSize=10;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="interface">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="670" as="sourcePoint" />
+            <mxPoint x="450" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-15" edge="1" parent="1" source="records" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;labelBackgroundColor=default;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="870" y="400" as="sourcePoint" />
+            <mxPoint x="800" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-16" connectable="0" parent="4f9E9NTOsXPP6poU2Y-o-15" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="game logs" vertex="1">
+          <mxGeometry relative="1" x="-0.1458" y="-2" as="geometry">
+            <mxPoint x="-10" y="-8" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-18" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="JSON" vertex="1">
+          <mxGeometry height="80" width="80" x="760" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-19" edge="1" parent="1" source="records" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;labelBackgroundColor=default;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1050" y="440" as="sourcePoint" />
+            <mxPoint x="960" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-20" connectable="0" parent="4f9E9NTOsXPP6poU2Y-o-19" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="game results" vertex="1">
+          <mxGeometry relative="1" x="-0.1458" y="-2" as="geometry">
+            <mxPoint x="10" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-21" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="SQL" vertex="1">
+          <mxGeometry height="80" width="80" x="920" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="4f9E9NTOsXPP6poU2Y-o-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Visualization Software" vertex="1">
+          <mxGeometry height="80" width="160" x="1020" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="simulator" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;strokeColor=#666666;fontColor=#666666;" value="Simulator Interface" vertex="1">
+          <mxGeometry height="80" width="160" x="109.94" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="cards" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Cards" vertex="1">
+          <mxGeometry height="80" width="160" x="69.94" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="card-data" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="Card data&lt;br&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;&lt;i&gt;stats, effects&lt;/i&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="100" x="139.94" y="760" as="geometry" />
+        </mxCell>
+        <mxCell id="e-agents-sim" edge="1" parent="1" source="agents" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;labelBackgroundColor=default;strokeColor=#666666;fontColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="simulator" value="MCTS agents">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="i-own-sim" edge="1" parent="1" source="own-engine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;endArrow=block;endFill=0;endSize=10;strokeColor=#666666;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="simulator" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-agents-cards" edge="1" parent="1" source="agents-back2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;labelBackgroundColor=default;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="cards" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e-own-data" edge="1" parent="1" source="own-engine" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;labelBackgroundColor=default;strokeColor=#666666;fontColor=#666666;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" target="card-data" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5SA07TrG5GuzFp2Qs57N-1" edge="1" parent="1" source="cards" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" target="card-data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="5SA07TrG5GuzFp2Qs57N-2" connectable="0" parent="5SA07TrG5GuzFp2Qs57N-1" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Reads" vertex="1">
+          <mxGeometry relative="1" x="-0.0293" y="-2" as="geometry">
+            <mxPoint x="-18" y="-25" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9-6HBxfw9EXsF_1d-M-F-2" edge="1" parent="1" source="9-6HBxfw9EXsF_1d-M-F-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="evaluator">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="9-6HBxfw9EXsF_1d-M-F-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Entry Point" vertex="1">
+          <mxGeometry height="80" width="160" x="360" y="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

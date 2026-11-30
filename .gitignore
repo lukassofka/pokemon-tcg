@@ -9,6 +9,9 @@ wheels/
 # Virtual environments
 .venv
 
+# ipynb
+.ipynb_checkpoints
+
 # project
 replays/
 data/
