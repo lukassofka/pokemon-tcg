@@ -12,12 +12,20 @@ LOG_PATH = "logs/game.jsonl"
 
 def start_log():
     """Init empty log file."""
+
     with open(LOG_PATH, "w") as f:
         f.close()
 
 
-def end_log(last_record):
+def end_log(observation):
     """Add last log about the end of the game."""
+
+    last_record = {
+        "event": "end",
+        "result": observation["current"]["result"],
+        "observation": observation,
+    }
+
     with open(LOG_PATH, "a") as f:
         f.write(json.dumps(last_record) + "\n")
 

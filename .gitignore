@@ -13,7 +13,7 @@ wheels/
 .ipynb_checkpoints
 
 # project
-replays/
+logs/
 data/
 .env
 kaggle.json

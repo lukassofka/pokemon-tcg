@@ -13,11 +13,11 @@ from kaggle_environments.envs.cabt.cg.game import (
     battle_select,
     battle_start,
 )
-from rich import print as rprint
 
 # Setup the env
 log.start_log()
 observation, start_data = battle_start(deck, deck)
+
 
 # Log every observation
 @log.log_decision
@@ -38,14 +38,9 @@ while observation["current"]["result"] == -1:
     observation = battle_select(indices)
 
     # rprint(observation)
+    # time.sleep(5)
 
 
 # Clean up after the game
-log.end_log(
-    {
-        "event": "end",
-        "result": observation["current"]["result"],
-        "observation": observation,
-    }
-)
+log.end_log(observation)
 battle_finish()
