@@ -22,8 +22,9 @@ fi
 for diagram in "${diagrams[@]}"; do
     name="${diagram%.drawio}"    # strip the extension: pokemon_tcg.drawio -> pokemon_tcg
     echo "exporting $diagram"
-    drawio --export --format png --scale 2 --border 10 --output "$name.png" "$diagram"
-    drawio --export --format svg --border 10 --output "$name.svg" "$diagram"
+    # 2>/dev/null hides draw.io's harmless graphics warnings; set -e still stops on a real failure
+    drawio --export --format png --scale 2 --border 10 --output "$name.png" "$diagram" 2>/dev/null
+    drawio --export --format svg --border 10 --output "$name.svg" "$diagram" 2>/dev/null
 done
 
 echo "done"
