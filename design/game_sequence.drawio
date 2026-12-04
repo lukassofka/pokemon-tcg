@@ -1,0 +1,290 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="F1YE_2BjGT08byd_WPiG">
+    <mxGraphModel dx="2509" dy="1009" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="LlKrXqR9ylcd3AfQit6Q-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Agent Registry" vertex="1">
+          <mxGeometry height="60" width="160" x="-360" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LlKrXqR9ylcd3AfQit6Q-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Evaluator" vertex="1">
+          <mxGeometry height="60" width="160" x="-120" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="LlKrXqR9ylcd3AfQit6Q-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Game Runner" vertex="1">
+          <mxGeometry height="60" width="160" x="120" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="5p1Oqoj84GvilYMbbWRy-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Entry Point" vertex="1">
+          <mxGeometry height="60" width="160" x="-600" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="5p1Oqoj84GvilYMbbWRy-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Game Agent" vertex="1">
+          <mxGeometry height="60" width="160" x="360" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="5p1Oqoj84GvilYMbbWRy-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Cards" vertex="1">
+          <mxGeometry height="60" width="160" x="600" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="5p1Oqoj84GvilYMbbWRy-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontStyle=1" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Sequence Diagram: an evaluation run on the Kaggle Engine&lt;/font&gt;" vertex="1">
+          <mxGeometry height="40" width="410" x="-850" as="geometry" />
+        </mxCell>
+        <mxCell id="5p1Oqoj84GvilYMbbWRy-16" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Kaggle Engine&lt;div&gt;&lt;font size=&quot;1&quot;&gt;&lt;i&gt;closed binary&lt;/i&gt;&lt;/font&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="1080" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="5p1Oqoj84GvilYMbbWRy-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Logging" vertex="1">
+          <mxGeometry height="60" width="160" x="1320" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="5p1Oqoj84GvilYMbbWRy-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;div&gt;Kaggle Backend&lt;/div&gt;&lt;div&gt;&lt;i&gt;&lt;font style=&quot;font-size: 10px;&quot;&gt;implements Game Engine Interface&lt;/font&gt;&lt;/i&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="160" x="840" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Statistics Module" vertex="1">
+          <mxGeometry height="60" width="160" x="1560" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="790" width="1540" x="-90" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="365" width="1270" x="160" y="531" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;" value="" vertex="1">
+          <mxGeometry height="80" width="310" x="410" y="625" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-7" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-520" y="120" as="sourcePoint" />
+            <mxPoint x="-520" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-8" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-280" y="120" as="sourcePoint" />
+            <mxPoint x="-280" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-9" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-40" y="120" as="sourcePoint" />
+            <mxPoint x="-40" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-10" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="120" as="sourcePoint" />
+            <mxPoint x="200" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-11" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="120" as="sourcePoint" />
+            <mxPoint x="440" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-12" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="120" as="sourcePoint" />
+            <mxPoint x="680" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-13" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="120" as="sourcePoint" />
+            <mxPoint x="920" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-14" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1160" y="120" as="sourcePoint" />
+            <mxPoint x="1160" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-15" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1400" y="120" as="sourcePoint" />
+            <mxPoint x="1400" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-16" edge="1" parent="1" style="endArrow=none;dashed=1;html=1;rounded=0;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1640" y="120" as="sourcePoint" />
+            <mxPoint x="1640" y="1280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-17" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;get_agent(agent_name) for both players&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-520" y="200" as="sourcePoint" />
+            <mxPoint x="-280" y="200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-18" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;curved=0;rounded=0;endFill=0;dashed=1;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;agent_0, agent_1&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-280" y="225" as="sourcePoint" />
+            <mxPoint x="-520" y="225" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-19" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;get_deck(name) for both players&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-520" y="250" as="sourcePoint" />
+            <mxPoint x="680" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-20" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;curved=0;rounded=0;endFill=0;dashed=1;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;deck_0, deck_1&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="275" as="sourcePoint" />
+            <mxPoint x="-520" y="275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-21" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;evaluate(n_games, agent_0, agent_1, deck_0, deck_1)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-520" y="300" as="sourcePoint" />
+            <mxPoint x="-40" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-22" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;play_game(agents, decks)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-40" y="405" as="sourcePoint" />
+            <mxPoint x="200" y="405" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-23" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;start(deck_0, deck_1)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="430" as="sourcePoint" />
+            <mxPoint x="920" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-24" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;battle_start(deck_0, deck_1)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="455" as="sourcePoint" />
+            <mxPoint x="1160" y="455" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-25" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;curved=0;rounded=0;endFill=0;dashed=1;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;raw dictionary&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1160" y="480" as="sourcePoint" />
+            <mxPoint x="920" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-26" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;curved=0;rounded=0;endFill=0;dashed=1;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;player, observation&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="505" as="sourcePoint" />
+            <mxPoint x="200" y="505" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-27" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;choose(observation)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="610" as="sourcePoint" />
+            <mxPoint x="440" y="610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-28" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;get_card(id)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="440" y="675" as="sourcePoint" />
+            <mxPoint x="680" y="675" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-29" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;curved=0;rounded=0;endFill=0;dashed=1;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;CardInfo or None&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="680" y="700" as="sourcePoint" />
+            <mxPoint x="440" y="700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-30" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;curved=0;rounded=0;endFill=0;dashed=1;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;action&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="440" y="745" as="sourcePoint" />
+            <mxPoint x="200" y="745" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-31" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;record_decision(observation, action)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="770" as="sourcePoint" />
+            <mxPoint x="1400" y="770" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-32" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;apply(action)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="795" as="sourcePoint" />
+            <mxPoint x="920" y="795" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-33" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;battle_select(indices)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="820" as="sourcePoint" />
+            <mxPoint x="1160" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-34" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;curved=0;rounded=0;endFill=0;dashed=1;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;raw dictionary&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1160" y="845" as="sourcePoint" />
+            <mxPoint x="920" y="845" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-35" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;curved=0;rounded=0;endFill=0;dashed=1;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;next_player, observation (or: game over)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="870" as="sourcePoint" />
+            <mxPoint x="200" y="870" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-36" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;result()&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="955" as="sourcePoint" />
+            <mxPoint x="920" y="955" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-37" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;curved=0;rounded=0;endFill=0;dashed=1;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;GameResult&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="980" as="sourcePoint" />
+            <mxPoint x="200" y="980" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-38" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;record_result(result)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="1005" as="sourcePoint" />
+            <mxPoint x="1400" y="1005" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-39" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;finish()&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="1030" as="sourcePoint" />
+            <mxPoint x="920" y="1030" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-40" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;battle_finish()&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="1055" as="sourcePoint" />
+            <mxPoint x="1160" y="1055" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-41" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;curved=0;rounded=0;endFill=0;dashed=1;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;GameResult&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="1090" as="sourcePoint" />
+            <mxPoint x="-40" y="1090" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-42" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;summarize(results)&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-40" y="1185" as="sourcePoint" />
+            <mxPoint x="1640" y="1185" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-43" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;curved=0;rounded=0;endFill=0;dashed=1;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;win rate, confidence interval&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1640" y="1210" as="sourcePoint" />
+            <mxPoint x="-40" y="1210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-44" edge="1" parent="1" style="html=1;verticalAlign=bottom;endArrow=open;curved=0;rounded=0;endFill=0;dashed=1;" value="&lt;font face=&quot;JetBrains&quot;&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;report&lt;/span&gt;&lt;/font&gt;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="-40" y="1235" as="sourcePoint" />
+            <mxPoint x="-520" y="1235" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seq-2" parent="1" style="text;html=1;strokeColor=none;fillColor=default;align=left;verticalAlign=middle;rounded=0;fontSize=11;spacingLeft=6;labelBackgroundColor=default;" value="&lt;i&gt;loop: [n_games times, seats swapped after every game]&lt;/i&gt;" vertex="1">
+          <mxGeometry height="24" width="290" x="-88" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-4" parent="1" style="text;html=1;strokeColor=none;fillColor=default;align=left;verticalAlign=middle;rounded=0;fontSize=11;spacingLeft=6;labelBackgroundColor=default;" value="&lt;i&gt;loop: [until the game is over]&lt;/i&gt;" vertex="1">
+          <mxGeometry height="24" width="190" x="161" y="532" as="geometry" />
+        </mxCell>
+        <mxCell id="seq-6" parent="1" style="text;html=1;strokeColor=none;fillColor=default;align=left;verticalAlign=middle;rounded=0;fontSize=11;spacingLeft=6;labelBackgroundColor=default;" value="&lt;i&gt;opt: [agent needs card info]&lt;/i&gt;" vertex="1">
+          <mxGeometry height="24" width="190" x="411" y="626" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
