@@ -6,17 +6,31 @@
 
 import json
 from pathlib import Path
+from typing import Self
 
 
 class Recorder:
-    """Write one game's decisions and result to a JSON Lines file (one JSON object per line)."""
+    """Write one games's decisions nad result to a JSON file.
+
+    Use it as a context manager, so the file is alwaus closed:
+
+        with Recorder(path) as recorder:
+            ...
+    """
 
     def __init__(self, path: Path) -> None:
-        """Prepare an empty log file at `path`, creating missing folders."""
+        """Save the log path and create missing folder."""
         self.path = path
-
         self.path.parent.mkdir(parents=True, exist_ok=True)
-        self.path.write_text("", encoding="utf-8")
+
+    def __enter__(self) -> Self:
+        """Open a new, empty log file."""
+        self.file = open(self.path, "w", encoding="utf-8")
+        return self
+
+    def __exit__(self, *exc_info: object) -> None:
+        """Close the log file."""
+        self.file.close()
 
     def record_decision(self, observation: dict, action: list[int]) -> None:
         """Append one decision: what the deciding player saw and what it chose."""
@@ -43,5 +57,4 @@ class Recorder:
 
     def _write_log_line(self, record: dict) -> None:
         """Append `record` as one JSON line to the log file."""
-        with open(self.path, "a", encoding="utf-8") as f:
-            f.write(json.dumps(record) + "\n")
+        self.file.write(json.dumps(record) + "\n")

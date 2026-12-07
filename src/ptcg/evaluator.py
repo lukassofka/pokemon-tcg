@@ -4,6 +4,7 @@
 # Author: Lukas Sofka
 # Email: lukassofka@gmail.com
 
+from contextlib import nullcontext
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -40,19 +41,29 @@ def evaluate(
     """
     results = MatchResult()
     for game in range(n_games):
-        recorder = Recorder(log_dir / f"game_{game + 1:04d}.jsonl") if log_dir else None
+        log = (
+            Recorder(log_dir / f"game_{game + 1:04d}.jsonl")
+            if log_dir
+            else nullcontext()
+        )
 
-        seat_a = game % 2
-        if seat_a == 0:
-            result = play_game(engine, [agent_a, agent_b], [deck_a, deck_b], recorder)
-        else:
-            result = play_game(engine, [agent_b, agent_a], [deck_b, deck_a], recorder)
+        # Open the logging file
+        with log as recorder:
+            seat_a = game % 2
+            if seat_a == 0:
+                result = play_game(
+                    engine, [agent_a, agent_b], [deck_a, deck_b], recorder
+                )
+            else:
+                result = play_game(
+                    engine, [agent_b, agent_a], [deck_b, deck_a], recorder
+                )
 
-        if result == seat_a:
-            results.wins_agent_a += 1
-        elif result == 1 - seat_a:
-            results.wins_agent_b += 1
-        else:
-            results.draws += 1
+            if result == seat_a:
+                results.wins_agent_a += 1
+            elif result == 1 - seat_a:
+                results.wins_agent_b += 1
+            else:
+                results.draws += 1
 
     return results
