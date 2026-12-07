@@ -1,35 +1,30 @@
 # File: random_game.py
-# Brief: First model to try out the possibilities of the project
+# Brief: Play one game between two random agents, optionally with an HTML replay
 #
 # Author: Lukas Sofka
 # Email: lukassofka@gmail.com
 
 import argparse
-from collections.abc import Callable
 from datetime import datetime
 from pathlib import Path
 
-import log
 from kaggle_environments import make
 from kaggle_environments.envs.cabt.cabt import deck
-from kaggle_environments.envs.cabt.cg.game import (
-    battle_finish,
-    battle_select,
-    battle_start,
-)
 
-# Import agents
+from ptcg.agents import Agent
 from ptcg.agents.random_agent import random_agent
+from ptcg.engines.kaggle import KaggleEngine
+from ptcg.recorder import Recorder
+from ptcg.runner import play_game
 
+LOG_PATH = Path("logs/game.jsonl")
 REPLAY_DIR = Path("data/replays")
-Agent = Callable[[dict], list[int]]
 
 
 def make_kaggle_agent(agent: Agent) -> Agent:
-    """Wrap the kaggle_agent to pass in the agent argument"""
+    """Wrap `agent` in the shape Kaggle's wrapper expects: the first call asks for the deck."""
 
     def kaggle_agent(observation: dict) -> list[int]:
-        """The same agent in the shape Kaggle's wrapper expects: the first call asks for the deck."""
         if observation["select"] is None:
             return deck
         return agent(observation)
@@ -37,38 +32,15 @@ def make_kaggle_agent(agent: Agent) -> Agent:
     return kaggle_agent
 
 
-def play_direct(agent: Agent) -> int:
-    """Play one game by driving the engine directly, logging every decision.
-    Returs the result of the game: 0 or 1 = the winning player.
-    """
-
-    # Start the logging
-    log.start_log()
-    observation, _ = battle_start(deck, deck)
-
-    # Take random options until the game ends
-    while observation["current"]["result"] == -1:
-        indices = agent(observation)
-        observation = battle_select(indices)
-
-    # Write final log about the result
-    log.end_log(observation)
-    battle_finish()
-    return observation["current"]["result"]
-
-
 def play_with_replay(agent: Agent) -> None:
-    """Play one game through Kaggle's wrapper and save its HTML replay."""
-    log.start_log()
+    """Play one game through Kaggle's wrapper and save its HTML replay (not logged)."""
 
-    # make is Kaggle's function for building environment
+    # make is Kaggle's function for building an environment
     # cabt is the card-battle environment
     # bo = best of 1
     env = make("cabt", configuration={"bo": 1})
 
-    # Run the whole battle on its own without any helper while loop
-    # env also stores all the details about the game
-
+    # Kaggle's wrapper runs the whole battle itself and stores every step for the replay
     kaggle_agent = make_kaggle_agent(agent)
     env.run([kaggle_agent, kaggle_agent])
 
@@ -79,31 +51,36 @@ def play_with_replay(agent: Agent) -> None:
     # Check whether Kaggle returned the HTML contents
     html = env.render(mode="html")
     if html is None:
-        raise RuntimeError("Kaggle did not returned HTML")
+        raise RuntimeError("Kaggle did not return HTML")
 
     # Save the HTML
-    path.write_text(html)
+    path.write_text(html, encoding="utf-8")
     print(f"Replay saved to {path}")
 
 
 def main() -> None:
-    # Parses the arguments provided by the caller (makefile)
-    parser = argparse.ArgumentParser()
+    # Parses the arguments given on the command line
+    parser = argparse.ArgumentParser(
+        description="Play one game between two random agents."
+    )
     parser.add_argument(
         "--replay",
         action="store_true",
-        help="saves the replay as HTML to data/replays/",
+        help="save the replay as HTML to data/replays/",
     )
 
     arguments = parser.parse_args()
 
     # One place to choose the agent from
-    agent = log.log_decision(random_agent)
+    agent = random_agent
 
     if arguments.replay:
         play_with_replay(agent)
     else:
-        print("Winner:", play_direct(agent))
+        result = play_game(
+            KaggleEngine(), [agent, agent], [deck, deck], Recorder(LOG_PATH)
+        )
+        print("Winner:", result)
 
 
 if __name__ == "__main__":
